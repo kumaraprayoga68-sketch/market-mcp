@@ -1,0 +1,2816 @@
+{
+  "generated_at": "2026-12-12T04:43:12",
+  "duration_seconds": 5.4,
+  "quick_mode": false,
+  "market": {
+    "groups": {
+      "us_equity": [
+        {
+          "name": "S&P 500",
+          "symbol": "^GSPC",
+          "price": 7066.17,
+          "change_pct": 0.278152,
+          "currency": "USD"
+        },
+        {
+          "name": "Nasdaq",
+          "symbol": "^IXIC",
+          "price": 23587.96,
+          "change_pct": 1.086897,
+          "currency": "USD"
+        },
+        {
+          "name": "Dow Jones",
+          "symbol": "^DJI",
+          "price": 48993.9,
+          "change_pct": -0.314739,
+          "currency": "USD"
+        }
+      ],
+      "volatility": [
+        {
+          "name": "VIX",
+          "symbol": "^VIX",
+          "price": 23.25,
+          "change_pct": -11.361035,
+          "currency": "USD"
+        }
+      ],
+      "asia": [
+        {
+          "name": "IDX Composite",
+          "symbol": "^JKSE",
+          "price": 5194.49,
+          "change_pct": -2.218695,
+          "currency": "IDR"
+        },
+        {
+          "name": "Nikkei 225",
+          "symbol": "^N225",
+          "price": 57564.61,
+          "change_pct": -3.760704,
+          "currency": "JPY"
+        },
+        {
+          "name": "Hang Seng",
+          "symbol": "^HSI",
+          "price": 22227.41,
+          "change_pct": -0.878594,
+          "currency": "HKD"
+        }
+      ],
+      "crypto": [
+        {
+          "name": "Bitcoin",
+          "symbol": "BTC-USD",
+          "price": 47517.46,
+          "change_pct": 1.367059,
+          "currency": "USD"
+        },
+        {
+          "name": "Ethereum",
+          "symbol": "ETH-USD",
+          "price": 1458.3,
+          "change_pct": 0.707039,
+          "currency": "USD"
+        }
+      ],
+      "fx_commodity": [
+        {
+          "name": "USD/IDR",
+          "symbol": "USDIDR=X",
+          "price": 18400.0,
+          "change_pct": 0.141504,
+          "currency": "IDR"
+        },
+        {
+          "name": "Gold",
+          "symbol": "GC=F",
+          "price": 3753.4,
+          "change_pct": 0.202893,
+          "currency": "USD"
+        },
+        {
+          "name": "Crude Oil",
+          "symbol": "CL=F",
+          "price": 76.95,
+          "change_pct": -6.055431,
+          "currency": "USD"
+        }
+      ]
+    },
+    "biggest_movers": [
+      {
+        "name": "VIX",
+        "symbol": "^VIX",
+        "price": 23.25,
+        "change_pct": -11.361035,
+        "currency": "USD"
+      },
+      {
+        "name": "Crude Oil",
+        "symbol": "CL=F",
+        "price": 76.95,
+        "change_pct": -6.055431,
+        "currency": "USD"
+      },
+      {
+        "name": "Nikkei 225",
+        "symbol": "^N225",
+        "price": 57564.61,
+        "change_pct": -3.760704,
+        "currency": "JPY"
+      },
+      {
+        "name": "IDX Composite",
+        "symbol": "^JKSE",
+        "price": 5194.49,
+        "change_pct": -2.218695,
+        "currency": "IDR"
+      },
+      {
+        "name": "Bitcoin",
+        "symbol": "BTC-USD",
+        "price": 47517.46,
+        "change_pct": 1.367059,
+        "currency": "USD"
+      }
+    ]
+  },
+  "crypto": {
+    "universe_size": 33,
+    "by_volume": [
+      {
+        "symbol": "BTCUSDT",
+        "base": "BTC",
+        "price": 47534.17,
+        "change_pct": 1.433,
+        "high_24h": 47646.74,
+        "low_24h": 45649.23,
+        "volume_quote_24h": 1235117840.82286,
+        "trades_24h": 4995323
+      },
+      {
+        "symbol": "ETHUSDT",
+        "base": "ETH",
+        "price": 1459.1,
+        "change_pct": 0.166,
+        "high_24h": 1467.44,
+        "low_24h": 1411.77,
+        "volume_quote_24h": 349429101.743972,
+        "trades_24h": 1719229
+      },
+      {
+        "symbol": "SOLUSDT",
+        "base": "SOL",
+        "price": 57.9,
+        "change_pct": -0.224,
+        "high_24h": 58.08,
+        "low_24h": 55.96,
+        "volume_quote_24h": 252683606.53236,
+        "trades_24h": 590098
+      },
+      {
+        "symbol": "ZECUSDT",
+        "base": "ZEC",
+        "price": 734.46,
+        "change_pct": -1.334,
+        "high_24h": 746.89,
+        "low_24h": 689.04,
+        "volume_quote_24h": 145575297.05584,
+        "trades_24h": 1220126
+      },
+      {
+        "symbol": "XRPUSDT",
+        "base": "XRP",
+        "price": 0.7807,
+        "change_pct": -0.51,
+        "high_24h": 0.7861,
+        "low_24h": 0.7604,
+        "volume_quote_24h": 87784744.32308,
+        "trades_24h": 290672
+      },
+      {
+        "symbol": "SOXLBUSDT",
+        "base": "SOXLB",
+        "price": 34.14,
+        "change_pct": 15.377,
+        "high_24h": 34.75,
+        "low_24h": 28.28,
+        "volume_quote_24h": 72776705.42192,
+        "trades_24h": 273008
+      },
+      {
+        "symbol": "PREDICTUSDT",
+        "base": "PREDICT",
+        "price": 0.8465,
+        "change_pct": 191.897,
+        "high_24h": 0.96,
+        "low_24h": 0.29,
+        "volume_quote_24h": 57897002.19787,
+        "trades_24h": 636708
+      },
+      {
+        "symbol": "ATUSDT",
+        "base": "AT",
+        "price": 0.1511,
+        "change_pct": 265.86,
+        "high_24h": 0.1693,
+        "low_24h": 0.0409,
+        "volume_quote_24h": 56989014.85565,
+        "trades_24h": 760868
+      },
+      {
+        "symbol": "BNBUSDT",
+        "base": "BNB",
+        "price": 448.2,
+        "change_pct": 1.064,
+        "high_24h": 449.77,
+        "low_24h": 433.1,
+        "volume_quote_24h": 53324582.42453,
+        "trades_24h": 315372
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "base": "HYPE",
+        "price": 59.65,
+        "change_pct": 0.218,
+        "high_24h": 60.52,
+        "low_24h": 57.55,
+        "volume_quote_24h": 51396511.2981,
+        "trades_24h": 170151
+      },
+      {
+        "symbol": "NVDABUSDT",
+        "base": "NVDAB",
+        "price": 127.8,
+        "change_pct": 2.363,
+        "high_24h": 128.99,
+        "low_24h": 122.66,
+        "volume_quote_24h": 47905865.16626,
+        "trades_24h": 183079
+      },
+      {
+        "symbol": "TRXUSDT",
+        "base": "TRX",
+        "price": 0.269,
+        "change_pct": 0.149,
+        "high_24h": 0.2704,
+        "low_24h": 0.2675,
+        "volume_quote_24h": 37356665.51145,
+        "trades_24h": 74637
+      },
+      {
+        "symbol": "NEARUSDT",
+        "base": "NEAR",
+        "price": 2.579,
+        "change_pct": -1.49,
+        "high_24h": 2.649,
+        "low_24h": 2.498,
+        "volume_quote_24h": 33370868.8554,
+        "trades_24h": 171914
+      },
+      {
+        "symbol": "LTCUSDT",
+        "base": "LTC",
+        "price": 38.36,
+        "change_pct": 4.495,
+        "high_24h": 40.7,
+        "low_24h": 36.06,
+        "volume_quote_24h": 29045335.52604,
+        "trades_24h": 323029
+      },
+      {
+        "symbol": "SPCXBUSDT",
+        "base": "SPCXB",
+        "price": 144.36,
+        "change_pct": 5.557,
+        "high_24h": 144.94,
+        "low_24h": 135.7,
+        "volume_quote_24h": 26581118.28065,
+        "trades_24h": 87577
+      },
+      {
+        "symbol": "EDENUSDT",
+        "base": "EDEN",
+        "price": 0.09685,
+        "change_pct": -6.606,
+        "high_24h": 0.12118,
+        "low_24h": 0.07762,
+        "volume_quote_24h": 23689051.395897,
+        "trades_24h": 422076
+      },
+      {
+        "symbol": "PEPEUSDT",
+        "base": "PEPE",
+        "price": 4e-06,
+        "change_pct": -1.084,
+        "high_24h": 4e-06,
+        "low_24h": 3e-06,
+        "volume_quote_24h": 22467215.33356,
+        "trades_24h": 71498
+      },
+      {
+        "symbol": "UUSDT",
+        "base": "U",
+        "price": 1.0007,
+        "change_pct": -0.02,
+        "high_24h": 1.0009,
+        "low_24h": 1.0005,
+        "volume_quote_24h": 21843490.4349,
+        "trades_24h": 17856
+      },
+      {
+        "symbol": "ENAUSDT",
+        "base": "ENA",
+        "price": 0.1019,
+        "change_pct": 8.751,
+        "high_24h": 0.1059,
+        "low_24h": 0.0924,
+        "volume_quote_24h": 21027971.163496,
+        "trades_24h": 74577
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "base": "DOGE",
+        "price": 0.04779,
+        "change_pct": 0.547,
+        "high_24h": 0.04784,
+        "low_24h": 0.04594,
+        "volume_quote_24h": 20683435.76713,
+        "trades_24h": 184588
+      },
+      {
+        "symbol": "XLMUSDT",
+        "base": "XLM",
+        "price": 0.1236,
+        "change_pct": 1.645,
+        "high_24h": 0.1265,
+        "low_24h": 0.1168,
+        "volume_quote_24h": 15670123.2294,
+        "trades_24h": 109064
+      },
+      {
+        "symbol": "BARDUSDT",
+        "base": "BARD",
+        "price": 0.0713,
+        "change_pct": 28.007,
+        "high_24h": 0.109,
+        "low_24h": 0.0554,
+        "volume_quote_24h": 15455691.76001,
+        "trades_24h": 184906
+      },
+      {
+        "symbol": "MSTRBUSDT",
+        "base": "MSTRB",
+        "price": 62.32,
+        "change_pct": -2.366,
+        "high_24h": 64.98,
+        "low_24h": 60.19,
+        "volume_quote_24h": 15290308.93654,
+        "trades_24h": 42238
+      },
+      {
+        "symbol": "STRKUSDT",
+        "base": "STRK",
+        "price": 0.03991,
+        "change_pct": -6.752,
+        "high_24h": 0.04391,
+        "low_24h": 0.03924,
+        "volume_quote_24h": 14841926.97686,
+        "trades_24h": 175691
+      },
+      {
+        "symbol": "GOOGLBUSDT",
+        "base": "GOOGLB",
+        "price": 270.7,
+        "change_pct": 0.348,
+        "high_24h": 271.02,
+        "low_24h": 262.29,
+        "volume_quote_24h": 14113782.6526,
+        "trades_24h": 51693
+      },
+      {
+        "symbol": "UNIUSDT",
+        "base": "UNI",
+        "price": 3.814,
+        "change_pct": 2.142,
+        "high_24h": 3.817,
+        "low_24h": 3.65,
+        "volume_quote_24h": 12056411.57315,
+        "trades_24h": 56957
+      },
+      {
+        "symbol": "KITEUSDT",
+        "base": "KITE",
+        "price": 0.0746,
+        "change_pct": -37.046,
+        "high_24h": 0.1192,
+        "low_24h": 0.0735,
+        "volume_quote_24h": 11906174.01141,
+        "trades_24h": 181436
+      },
+      {
+        "symbol": "ANTBUSDT",
+        "base": "ANTB",
+        "price": 121.01,
+        "change_pct": 5.474,
+        "high_24h": 123.13,
+        "low_24h": 113.54,
+        "volume_quote_24h": 11779293.62735,
+        "trades_24h": 24043
+      },
+      {
+        "symbol": "XAUTUSDT",
+        "base": "XAUT",
+        "price": 3708.15,
+        "change_pct": 1.823,
+        "high_24h": 3722.07,
+        "low_24h": 3635.1,
+        "volume_quote_24h": 11677797.661311,
+        "trades_24h": 41345
+      },
+      {
+        "symbol": "LINKUSDT",
+        "base": "LINK",
+        "price": 7.253,
+        "change_pct": 1.64,
+        "high_24h": 7.275,
+        "low_24h": 6.908,
+        "volume_quote_24h": 11085674.10516,
+        "trades_24h": 116254
+      },
+      {
+        "symbol": "BABYUSDT",
+        "base": "BABY",
+        "price": 0.00524,
+        "change_pct": 8.041,
+        "high_24h": 0.008,
+        "low_24h": 0.0048,
+        "volume_quote_24h": 10499272.08165,
+        "trades_24h": 131054
+      },
+      {
+        "symbol": "SOXSBUSDT",
+        "base": "SOXSB",
+        "price": 48.61,
+        "change_pct": -14.644,
+        "high_24h": 59.3,
+        "low_24h": 47.62,
+        "volume_quote_24h": 10081553.2247,
+        "trades_24h": 29554
+      },
+      {
+        "symbol": "SUIUSDT",
+        "base": "SUI",
+        "price": 0.5844,
+        "change_pct": 1.195,
+        "high_24h": 0.5858,
+        "low_24h": 0.5614,
+        "volume_quote_24h": 10007082.552,
+        "trades_24h": 89059
+      }
+    ],
+    "gainers": [
+      {
+        "symbol": "ATUSDT",
+        "base": "AT",
+        "price": 0.1511,
+        "change_pct": 265.86,
+        "high_24h": 0.1693,
+        "low_24h": 0.0409,
+        "volume_quote_24h": 56989014.85565,
+        "trades_24h": 760868
+      },
+      {
+        "symbol": "PREDICTUSDT",
+        "base": "PREDICT",
+        "price": 0.8465,
+        "change_pct": 191.897,
+        "high_24h": 0.96,
+        "low_24h": 0.29,
+        "volume_quote_24h": 57897002.19787,
+        "trades_24h": 636708
+      },
+      {
+        "symbol": "BARDUSDT",
+        "base": "BARD",
+        "price": 0.0713,
+        "change_pct": 28.007,
+        "high_24h": 0.109,
+        "low_24h": 0.0554,
+        "volume_quote_24h": 15455691.76001,
+        "trades_24h": 184906
+      },
+      {
+        "symbol": "SOXLBUSDT",
+        "base": "SOXLB",
+        "price": 34.14,
+        "change_pct": 15.377,
+        "high_24h": 34.75,
+        "low_24h": 28.28,
+        "volume_quote_24h": 72776705.42192,
+        "trades_24h": 273008
+      },
+      {
+        "symbol": "ENAUSDT",
+        "base": "ENA",
+        "price": 0.1019,
+        "change_pct": 8.751,
+        "high_24h": 0.1059,
+        "low_24h": 0.0924,
+        "volume_quote_24h": 21027971.163496,
+        "trades_24h": 74577
+      },
+      {
+        "symbol": "BABYUSDT",
+        "base": "BABY",
+        "price": 0.00524,
+        "change_pct": 8.041,
+        "high_24h": 0.008,
+        "low_24h": 0.0048,
+        "volume_quote_24h": 10499272.08165,
+        "trades_24h": 131054
+      },
+      {
+        "symbol": "SPCXBUSDT",
+        "base": "SPCXB",
+        "price": 144.36,
+        "change_pct": 5.557,
+        "high_24h": 144.94,
+        "low_24h": 135.7,
+        "volume_quote_24h": 26581118.28065,
+        "trades_24h": 87577
+      },
+      {
+        "symbol": "ANTBUSDT",
+        "base": "ANTB",
+        "price": 121.01,
+        "change_pct": 5.474,
+        "high_24h": 123.13,
+        "low_24h": 113.54,
+        "volume_quote_24h": 11779293.62735,
+        "trades_24h": 24043
+      },
+      {
+        "symbol": "LTCUSDT",
+        "base": "LTC",
+        "price": 38.36,
+        "change_pct": 4.495,
+        "high_24h": 40.7,
+        "low_24h": 36.06,
+        "volume_quote_24h": 29045335.52604,
+        "trades_24h": 323029
+      },
+      {
+        "symbol": "NVDABUSDT",
+        "base": "NVDAB",
+        "price": 127.8,
+        "change_pct": 2.363,
+        "high_24h": 128.99,
+        "low_24h": 122.66,
+        "volume_quote_24h": 47905865.16626,
+        "trades_24h": 183079
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "KITEUSDT",
+        "base": "KITE",
+        "price": 0.0746,
+        "change_pct": -37.046,
+        "high_24h": 0.1192,
+        "low_24h": 0.0735,
+        "volume_quote_24h": 11906174.01141,
+        "trades_24h": 181436
+      },
+      {
+        "symbol": "SOXSBUSDT",
+        "base": "SOXSB",
+        "price": 48.61,
+        "change_pct": -14.644,
+        "high_24h": 59.3,
+        "low_24h": 47.62,
+        "volume_quote_24h": 10081553.2247,
+        "trades_24h": 29554
+      },
+      {
+        "symbol": "STRKUSDT",
+        "base": "STRK",
+        "price": 0.03991,
+        "change_pct": -6.752,
+        "high_24h": 0.04391,
+        "low_24h": 0.03924,
+        "volume_quote_24h": 14841926.97686,
+        "trades_24h": 175691
+      },
+      {
+        "symbol": "EDENUSDT",
+        "base": "EDEN",
+        "price": 0.09685,
+        "change_pct": -6.606,
+        "high_24h": 0.12118,
+        "low_24h": 0.07762,
+        "volume_quote_24h": 23689051.395897,
+        "trades_24h": 422076
+      },
+      {
+        "symbol": "MSTRBUSDT",
+        "base": "MSTRB",
+        "price": 62.32,
+        "change_pct": -2.366,
+        "high_24h": 64.98,
+        "low_24h": 60.19,
+        "volume_quote_24h": 15290308.93654,
+        "trades_24h": 42238
+      },
+      {
+        "symbol": "NEARUSDT",
+        "base": "NEAR",
+        "price": 2.579,
+        "change_pct": -1.49,
+        "high_24h": 2.649,
+        "low_24h": 2.498,
+        "volume_quote_24h": 33370868.8554,
+        "trades_24h": 171914
+      },
+      {
+        "symbol": "ZECUSDT",
+        "base": "ZEC",
+        "price": 734.46,
+        "change_pct": -1.334,
+        "high_24h": 746.89,
+        "low_24h": 689.04,
+        "volume_quote_24h": 145575297.05584,
+        "trades_24h": 1220126
+      },
+      {
+        "symbol": "PEPEUSDT",
+        "base": "PEPE",
+        "price": 4e-06,
+        "change_pct": -1.084,
+        "high_24h": 4e-06,
+        "low_24h": 3e-06,
+        "volume_quote_24h": 22467215.33356,
+        "trades_24h": 71498
+      },
+      {
+        "symbol": "XRPUSDT",
+        "base": "XRP",
+        "price": 0.7807,
+        "change_pct": -0.51,
+        "high_24h": 0.7861,
+        "low_24h": 0.7604,
+        "volume_quote_24h": 87784744.32308,
+        "trades_24h": 290672
+      },
+      {
+        "symbol": "SOLUSDT",
+        "base": "SOL",
+        "price": 57.9,
+        "change_pct": -0.224,
+        "high_24h": 58.08,
+        "low_24h": 55.96,
+        "volume_quote_24h": 252683606.53236,
+        "trades_24h": 590098
+      }
+    ]
+  },
+  "idx": {
+    "scanned": 40,
+    "gainers": [
+      {
+        "symbol": "MEGA.JK",
+        "name": "PT Bank Mega Tbk",
+        "price": 1975.0,
+        "change_pct": 0.0,
+        "volume": 84200
+      },
+      {
+        "symbol": "BNBA.JK",
+        "name": "PT Bank Bumi Arta Tbk",
+        "price": 695.0,
+        "change_pct": 0.0,
+        "volume": 261000
+      },
+      {
+        "symbol": "BTPN.JK",
+        "name": "PT Bank SMBC Indonesia Tbk",
+        "price": 2340.0,
+        "change_pct": 0.0,
+        "volume": 1100
+      },
+      {
+        "symbol": "BVIC.JK",
+        "name": "PT Bank Victoria International Tbk",
+        "price": 71.0,
+        "change_pct": 0.0,
+        "volume": 1218800
+      },
+      {
+        "symbol": "MAYA.JK",
+        "name": "PT Bank Mayapada Internasional Tbk",
+        "price": 160.0,
+        "change_pct": 0.0,
+        "volume": 333600
+      },
+      {
+        "symbol": "BANK.JK",
+        "name": "PT Bank Aladin Syariah Tbk",
+        "price": 197.0,
+        "change_pct": 0.0,
+        "volume": 770400
+      },
+      {
+        "symbol": "MCOR.JK",
+        "name": "PT Bank China Construction Bank Indonesia Tbk",
+        "price": 56.0,
+        "change_pct": 0.0,
+        "volume": 547100
+      },
+      {
+        "symbol": "BBSI.JK",
+        "name": "PT Krom Bank Indonesia Tbk",
+        "price": 3000.0,
+        "change_pct": 0.0,
+        "volume": 61500
+      },
+      {
+        "symbol": "BNGA.JK",
+        "name": "PT Bank CIMB Niaga Tbk",
+        "price": 1595.0,
+        "change_pct": -0.3125,
+        "volume": 1763400
+      },
+      {
+        "symbol": "PANS.JK",
+        "name": "PT Panin Sekuritas Tbk",
+        "price": 1560.0,
+        "change_pct": -0.319489,
+        "volume": 51900
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "BBKP.JK",
+        "name": "PT Bank KB Indonesia Tbk",
+        "price": 33.0,
+        "change_pct": -5.714286,
+        "volume": 16949100
+      },
+      {
+        "symbol": "BBHI.JK",
+        "name": "PT Allo Bank Indonesia Tbk",
+        "price": 515.0,
+        "change_pct": -5.504587,
+        "volume": 13391300
+      },
+      {
+        "symbol": "BBNI.JK",
+        "name": "PT Bank Negara Indonesia (Persero) Tbk",
+        "price": 3400.0,
+        "change_pct": -4.225352,
+        "volume": 36928600
+      },
+      {
+        "symbol": "BBRI.JK",
+        "name": "PT Bank Rakyat Indonesia (Persero) Tbk",
+        "price": 2900.0,
+        "change_pct": -3.654485,
+        "volume": 222035800
+      },
+      {
+        "symbol": "BBYB.JK",
+        "name": "PT Bank Neo Commerce Tbk",
+        "price": 159.0,
+        "change_pct": -3.636364,
+        "volume": 18700200
+      },
+      {
+        "symbol": "BEKS.JK",
+        "name": "PT. Bank Pembangunan Daerah Banten, Tbk",
+        "price": 28.0,
+        "change_pct": -3.448276,
+        "volume": 52251400
+      },
+      {
+        "symbol": "BMRI.JK",
+        "name": "PT Bank Mandiri (Persero) Tbk",
+        "price": 3780.0,
+        "change_pct": -3.076923,
+        "volume": 177701000
+      },
+      {
+        "symbol": "BSIM.JK",
+        "name": "PT Bank Sinarmas Tbk",
+        "price": 660.0,
+        "change_pct": -2.941176,
+        "volume": 30800
+      },
+      {
+        "symbol": "PNLF.JK",
+        "name": "PT Panin Financial Tbk",
+        "price": 161.0,
+        "change_pct": -2.424242,
+        "volume": 9402700
+      },
+      {
+        "symbol": "BTPS.JK",
+        "name": "PT Bank BTPN Syariah Tbk",
+        "price": 1090.0,
+        "change_pct": -2.242152,
+        "volume": 7758800
+      }
+    ]
+  },
+  "scans": {
+    "crypto": {
+      "oversold": {
+        "criterion": "RSI below 30",
+        "matched": 0,
+        "results": []
+      },
+      "overbought": {
+        "criterion": "RSI above 70",
+        "matched": 1,
+        "results": [
+          {
+            "symbol": "ATUSDT",
+            "price": 0.1511,
+            "rsi_14": 78.452734,
+            "rating": "weak_buy",
+            "rating_score": 0.429,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.94,
+            "adx_14": 54.3
+          }
+        ]
+      },
+      "uptrend": {
+        "criterion": "price above the 200-EMA with Supertrend pointing up",
+        "matched": 4,
+        "results": [
+          {
+            "symbol": "EDENUSDT",
+            "price": 0.0967,
+            "rsi_14": 65.712492,
+            "rating": "buy",
+            "rating_score": 0.571,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.35,
+            "adx_14": 47.6
+          },
+          {
+            "symbol": "ATUSDT",
+            "price": 0.1511,
+            "rsi_14": 78.452734,
+            "rating": "weak_buy",
+            "rating_score": 0.429,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.94,
+            "adx_14": 54.3
+          },
+          {
+            "symbol": "UUSDT",
+            "price": 1.0007,
+            "rsi_14": 54.462582,
+            "rating": "weak_buy",
+            "rating_score": 0.343,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 0.06,
+            "adx_14": 16.2
+          },
+          {
+            "symbol": "STRKUSDT",
+            "price": 0.03994,
+            "rsi_14": 50.113624,
+            "rating": "weak_buy",
+            "rating_score": 0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.06,
+            "adx_14": 32.0
+          }
+        ]
+      },
+      "downtrend": {
+        "criterion": "price below the 200-EMA with Supertrend pointing down",
+        "matched": 19,
+        "results": [
+          {
+            "symbol": "BNBUSDT",
+            "price": 448.23,
+            "rsi_14": 30.010142,
+            "rating": "sell",
+            "rating_score": -0.571,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.11,
+            "adx_14": 52.5
+          },
+          {
+            "symbol": "SOLUSDT",
+            "price": 57.91,
+            "rsi_14": 32.296251,
+            "rating": "sell",
+            "rating_score": -0.571,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.13,
+            "adx_14": 40.1
+          },
+          {
+            "symbol": "TRXUSDT",
+            "price": 0.269,
+            "rsi_14": 33.542128,
+            "rating": "sell",
+            "rating_score": -0.571,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.21,
+            "adx_14": 40.3
+          },
+          {
+            "symbol": "LINKUSDT",
+            "price": 7.255,
+            "rsi_14": 31.091846,
+            "rating": "sell",
+            "rating_score": -0.571,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.07,
+            "adx_14": 41.6
+          },
+          {
+            "symbol": "XLMUSDT",
+            "price": 0.1236,
+            "rsi_14": 46.148814,
+            "rating": "weak_sell",
+            "rating_score": -0.429,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.11,
+            "adx_14": 47.6
+          },
+          {
+            "symbol": "BABYUSDT",
+            "price": 0.00524,
+            "rsi_14": 30.499,
+            "rating": "weak_sell",
+            "rating_score": -0.429,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 1.47,
+            "adx_14": 27.2
+          },
+          {
+            "symbol": "BTCUSDT",
+            "price": 47540.55,
+            "rsi_14": 31.824304,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.1,
+            "adx_14": 50.7
+          },
+          {
+            "symbol": "ETHUSDT",
+            "price": 1459.1,
+            "rsi_14": 34.616175,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.05,
+            "adx_14": 44.6
+          },
+          {
+            "symbol": "XRPUSDT",
+            "price": 0.7807,
+            "rsi_14": 31.727556,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.13,
+            "adx_14": 38.4
+          },
+          {
+            "symbol": "NEARUSDT",
+            "price": 2.58,
+            "rsi_14": 34.845042,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.06,
+            "adx_14": 22.3
+          },
+          {
+            "symbol": "LTCUSDT",
+            "price": 38.36,
+            "rsi_14": 42.968127,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.17,
+            "adx_14": 38.9
+          },
+          {
+            "symbol": "ENAUSDT",
+            "price": 0.102,
+            "rsi_14": 46.146468,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.37,
+            "adx_14": 28.7
+          },
+          {
+            "symbol": "DOGEUSDT",
+            "price": 0.04779,
+            "rsi_14": 33.959473,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.12,
+            "adx_14": 43.6
+          },
+          {
+            "symbol": "UNIUSDT",
+            "price": 3.815,
+            "rsi_14": 32.972096,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.1,
+            "adx_14": 43.1
+          },
+          {
+            "symbol": "KITEUSDT",
+            "price": 0.0746,
+            "rsi_14": 32.07707,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 2.57,
+            "adx_14": 31.2
+          },
+          {
+            "symbol": "SUIUSDT",
+            "price": 0.5844,
+            "rsi_14": 34.871406,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.07,
+            "adx_14": 39.4
+          },
+          {
+            "symbol": "PEPEUSDT",
+            "price": 4e-06,
+            "rsi_14": 50.248273,
+            "rating": "weak_sell",
+            "rating_score": -0.171,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 0.07,
+            "adx_14": 11.4
+          },
+          {
+            "symbol": "ZECUSDT",
+            "price": 734.92,
+            "rsi_14": 41.887771,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.13,
+            "adx_14": 21.4
+          },
+          {
+            "symbol": "BARDUSDT",
+            "price": 0.0713,
+            "rsi_14": 47.496766,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.53,
+            "adx_14": 20.7
+          }
+        ]
+      },
+      "volume_spike": {
+        "criterion": "volume at least 2x its 20-bar average",
+        "matched": 1,
+        "results": [
+          {
+            "symbol": "KITEUSDT",
+            "price": 0.0746,
+            "rsi_14": 32.07707,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 2.57,
+            "adx_14": 31.2
+          }
+        ]
+      },
+      "squeeze": {
+        "criterion": "Bollinger width in the tightest quarter of its recent range",
+        "matched": 3,
+        "results": [
+          {
+            "symbol": "XLMUSDT",
+            "price": 0.1236,
+            "rsi_14": 46.148814,
+            "rating": "weak_sell",
+            "rating_score": -0.429,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.11,
+            "adx_14": 47.6
+          },
+          {
+            "symbol": "ENAUSDT",
+            "price": 0.102,
+            "rsi_14": 46.146468,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.37,
+            "adx_14": 28.7
+          },
+          {
+            "symbol": "HYPEUSDT",
+            "price": 59.64,
+            "rsi_14": 42.156927,
+            "rating": "weak_sell",
+            "rating_score": -0.167,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.19,
+            "adx_14": 21.3
+          }
+        ]
+      },
+      "_meta": {
+        "requested": 33,
+        "evaluated": 31,
+        "skipped": 2
+      }
+    },
+    "idx": {
+      "oversold": {
+        "criterion": "RSI below 30",
+        "matched": 3,
+        "results": [
+          {
+            "symbol": "BBHI.JK",
+            "price": 515.0,
+            "rsi_14": 28.660831,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 2.08,
+            "adx_14": 32.5
+          },
+          {
+            "symbol": "BSIM.JK",
+            "price": 660.0,
+            "rsi_14": 24.65378,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 1.17,
+            "adx_14": 20.1
+          },
+          {
+            "symbol": "AMAR.JK",
+            "price": 163.0,
+            "rsi_14": 23.971651,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.75,
+            "adx_14": 37.3
+          }
+        ]
+      },
+      "overbought": {
+        "criterion": "RSI above 70",
+        "matched": 0,
+        "results": []
+      },
+      "uptrend": {
+        "criterion": "price above the 200-EMA with Supertrend pointing up",
+        "matched": 6,
+        "results": [
+          {
+            "symbol": "CFIN.JK",
+            "price": 368.0,
+            "rsi_14": 65.638918,
+            "rating": "buy",
+            "rating_score": 0.571,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 2.28,
+            "adx_14": 29.7
+          },
+          {
+            "symbol": "BDMN.JK",
+            "price": 4770.0,
+            "rsi_14": 49.942116,
+            "rating": "weak_buy",
+            "rating_score": 0.257,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 1.08,
+            "adx_14": 9.8
+          },
+          {
+            "symbol": "BTPS.JK",
+            "price": 1090.0,
+            "rsi_14": 52.448697,
+            "rating": "neutral",
+            "rating_score": 0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 1.65,
+            "adx_14": 30.1
+          },
+          {
+            "symbol": "MEGA.JK",
+            "price": 1975.0,
+            "rsi_14": 58.211562,
+            "rating": "neutral",
+            "rating_score": 0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 3.94,
+            "adx_14": 26.9
+          },
+          {
+            "symbol": "BTPN.JK",
+            "price": 2340.0,
+            "rsi_14": 40.684718,
+            "rating": "neutral",
+            "rating_score": 0.0,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.0,
+            "adx_14": 42.7
+          },
+          {
+            "symbol": "SRTG.JK",
+            "price": 1685.0,
+            "rsi_14": 49.314554,
+            "rating": "neutral",
+            "rating_score": 0.0,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 0.79,
+            "adx_14": 11.3
+          }
+        ]
+      },
+      "downtrend": {
+        "criterion": "price below the 200-EMA with Supertrend pointing down",
+        "matched": 19,
+        "results": [
+          {
+            "symbol": "SDRA.JK",
+            "price": 151.0,
+            "rsi_14": 31.66089,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 2.06,
+            "adx_14": 25.9
+          },
+          {
+            "symbol": "MCOR.JK",
+            "price": 56.0,
+            "rsi_14": 44.10826,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.14,
+            "adx_14": 37.3
+          },
+          {
+            "symbol": "BBSI.JK",
+            "price": 3000.0,
+            "rsi_14": 44.440946,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.97,
+            "adx_14": 32.9
+          },
+          {
+            "symbol": "ADMF.JK",
+            "price": 7775.0,
+            "rsi_14": 45.307201,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.21,
+            "adx_14": 24.6
+          },
+          {
+            "symbol": "BFIN.JK",
+            "price": 760.0,
+            "rsi_14": 43.726537,
+            "rating": "weak_sell",
+            "rating_score": -0.257,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 0.19,
+            "adx_14": 8.6
+          },
+          {
+            "symbol": "BMRI.JK",
+            "price": 3780.0,
+            "rsi_14": 37.193252,
+            "rating": "weak_sell",
+            "rating_score": -0.171,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 1.32,
+            "adx_14": 14.6
+          },
+          {
+            "symbol": "BBTN.JK",
+            "price": 945.0,
+            "rsi_14": 40.478777,
+            "rating": "weak_sell",
+            "rating_score": -0.171,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 0.32,
+            "adx_14": 18.8
+          },
+          {
+            "symbol": "BJBR.JK",
+            "price": 720.0,
+            "rsi_14": 41.334715,
+            "rating": "weak_sell",
+            "rating_score": -0.171,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 1.43,
+            "adx_14": 19.9
+          },
+          {
+            "symbol": "BBKP.JK",
+            "price": 33.0,
+            "rsi_14": 44.34557,
+            "rating": "weak_sell",
+            "rating_score": -0.171,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 0.51,
+            "adx_14": 15.3
+          },
+          {
+            "symbol": "BGTG.JK",
+            "price": 76.0,
+            "rsi_14": 33.175316,
+            "rating": "weak_sell",
+            "rating_score": -0.171,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 0.6,
+            "adx_14": 17.1
+          },
+          {
+            "symbol": "MAYA.JK",
+            "price": 160.0,
+            "rsi_14": 40.908185,
+            "rating": "weak_sell",
+            "rating_score": -0.171,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 0.75,
+            "adx_14": 8.8
+          },
+          {
+            "symbol": "ARTO.JK",
+            "price": 525.0,
+            "rsi_14": 42.619415,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.27,
+            "adx_14": 22.9
+          },
+          {
+            "symbol": "BBHI.JK",
+            "price": 515.0,
+            "rsi_14": 28.660831,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 2.08,
+            "adx_14": 32.5
+          },
+          {
+            "symbol": "BSIM.JK",
+            "price": 660.0,
+            "rsi_14": 24.65378,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 1.17,
+            "adx_14": 20.1
+          },
+          {
+            "symbol": "BVIC.JK",
+            "price": 71.0,
+            "rsi_14": 43.149415,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.52,
+            "adx_14": 22.8
+          },
+          {
+            "symbol": "AMAR.JK",
+            "price": 163.0,
+            "rsi_14": 23.971651,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.75,
+            "adx_14": 37.3
+          },
+          {
+            "symbol": "PANS.JK",
+            "price": 1560.0,
+            "rsi_14": 51.007517,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.61,
+            "adx_14": 33.4
+          },
+          {
+            "symbol": "BBNI.JK",
+            "price": 3400.0,
+            "rsi_14": 38.483847,
+            "rating": "neutral",
+            "rating_score": -0.086,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 1.07,
+            "adx_14": 17.8
+          },
+          {
+            "symbol": "AGRO.JK",
+            "price": 108.0,
+            "rsi_14": 38.612781,
+            "rating": "neutral",
+            "rating_score": 0.0,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 0.6,
+            "adx_14": 11.8
+          }
+        ]
+      },
+      "volume_spike": {
+        "criterion": "volume at least 2x its 20-bar average",
+        "matched": 4,
+        "results": [
+          {
+            "symbol": "CFIN.JK",
+            "price": 368.0,
+            "rsi_14": 65.638918,
+            "rating": "buy",
+            "rating_score": 0.571,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 2.28,
+            "adx_14": 29.7
+          },
+          {
+            "symbol": "SDRA.JK",
+            "price": 151.0,
+            "rsi_14": 31.66089,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 2.06,
+            "adx_14": 25.9
+          },
+          {
+            "symbol": "MEGA.JK",
+            "price": 1975.0,
+            "rsi_14": 58.211562,
+            "rating": "neutral",
+            "rating_score": 0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 3.94,
+            "adx_14": 26.9
+          },
+          {
+            "symbol": "BBHI.JK",
+            "price": 515.0,
+            "rsi_14": 28.660831,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 2.08,
+            "adx_14": 32.5
+          }
+        ]
+      },
+      "squeeze": {
+        "criterion": "Bollinger width in the tightest quarter of its recent range",
+        "matched": 17,
+        "results": [
+          {
+            "symbol": "ADMF.JK",
+            "price": 7775.0,
+            "rsi_14": 45.307201,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.21,
+            "adx_14": 24.6
+          },
+          {
+            "symbol": "WOMF.JK",
+            "price": 268.0,
+            "rsi_14": 46.710554,
+            "rating": "weak_sell",
+            "rating_score": -0.286,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.12,
+            "adx_14": 28.5
+          },
+          {
+            "symbol": "BFIN.JK",
+            "price": 760.0,
+            "rsi_14": 43.726537,
+            "rating": "weak_sell",
+            "rating_score": -0.257,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 0.19,
+            "adx_14": 8.6
+          },
+          {
+            "symbol": "BMRI.JK",
+            "price": 3780.0,
+            "rsi_14": 37.193252,
+            "rating": "weak_sell",
+            "rating_score": -0.171,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 1.32,
+            "adx_14": 14.6
+          },
+          {
+            "symbol": "MAYA.JK",
+            "price": 160.0,
+            "rsi_14": 40.908185,
+            "rating": "weak_sell",
+            "rating_score": -0.171,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 0.75,
+            "adx_14": 8.8
+          },
+          {
+            "symbol": "ARTO.JK",
+            "price": 525.0,
+            "rsi_14": 42.619415,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.27,
+            "adx_14": 22.9
+          },
+          {
+            "symbol": "MEGA.JK",
+            "price": 1975.0,
+            "rsi_14": 58.211562,
+            "rating": "neutral",
+            "rating_score": 0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 3.94,
+            "adx_14": 26.9
+          },
+          {
+            "symbol": "BVIC.JK",
+            "price": 71.0,
+            "rsi_14": 43.149415,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.52,
+            "adx_14": 22.8
+          },
+          {
+            "symbol": "PANS.JK",
+            "price": 1560.0,
+            "rsi_14": 51.007517,
+            "rating": "neutral",
+            "rating_score": -0.143,
+            "trend_strength": "moderate",
+            "volume_vs_20bar_avg": 0.61,
+            "adx_14": 33.4
+          },
+          {
+            "symbol": "BBRI.JK",
+            "price": 2900.0,
+            "rsi_14": 38.807052,
+            "rating": "neutral",
+            "rating_score": 0.086,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 1.09,
+            "adx_14": 15.0
+          },
+          {
+            "symbol": "BBNI.JK",
+            "price": 3400.0,
+            "rsi_14": 38.483847,
+            "rating": "neutral",
+            "rating_score": -0.086,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 1.07,
+            "adx_14": 17.8
+          },
+          {
+            "symbol": "BJTM.JK",
+            "price": 500.0,
+            "rsi_14": 39.251698,
+            "rating": "neutral",
+            "rating_score": 0.0,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 1.93,
+            "adx_14": 14.6
+          },
+          {
+            "symbol": "AGRO.JK",
+            "price": 108.0,
+            "rsi_14": 38.612781,
+            "rating": "neutral",
+            "rating_score": 0.0,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 0.6,
+            "adx_14": 11.8
+          },
+          {
+            "symbol": "BNBA.JK",
+            "price": 695.0,
+            "rsi_14": 47.663444,
+            "rating": "neutral",
+            "rating_score": 0.0,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 1.05,
+            "adx_14": 13.0
+          },
+          {
+            "symbol": "BTPN.JK",
+            "price": 2340.0,
+            "rsi_14": 40.684718,
+            "rating": "neutral",
+            "rating_score": 0.0,
+            "trend_strength": "strong",
+            "volume_vs_20bar_avg": 0.0,
+            "adx_14": 42.7
+          },
+          {
+            "symbol": "TLKM.JK",
+            "price": 2090.0,
+            "rsi_14": 49.325846,
+            "rating": "neutral",
+            "rating_score": 0.0,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 0.41,
+            "adx_14": 11.8
+          },
+          {
+            "symbol": "SRTG.JK",
+            "price": 1685.0,
+            "rsi_14": 49.314554,
+            "rating": "neutral",
+            "rating_score": 0.0,
+            "trend_strength": "weak",
+            "volume_vs_20bar_avg": 0.79,
+            "adx_14": 11.3
+          }
+        ]
+      },
+      "_meta": {
+        "requested": 40,
+        "evaluated": 40,
+        "skipped": 0
+      }
+    }
+  },
+  "watchlist": [
+    {
+      "symbol": "BTCUSDT",
+      "market": "crypto",
+      "price": 47541.03,
+      "rating": "weak_sell",
+      "rating_score": -0.286,
+      "trend_strength": "strong",
+      "rsi_14": 31.825668,
+      "adx_14": 50.7,
+      "supertrend_direction": "down",
+      "ema_200": 70153.714237,
+      "atr_pct_of_price": 7.16,
+      "bullish_votes": 1,
+      "bearish_votes": 3,
+      "support_20bar": 40832.87,
+      "resistance_20bar": 64603.12
+    },
+    {
+      "symbol": "ETHUSDT",
+      "market": "crypto",
+      "price": 1459.1,
+      "rating": "weak_sell",
+      "rating_score": -0.286,
+      "trend_strength": "strong",
+      "rsi_14": 34.616175,
+      "adx_14": 44.6,
+      "supertrend_direction": "down",
+      "ema_200": 2075.756161,
+      "atr_pct_of_price": 7.15,
+      "bullish_votes": 1,
+      "bearish_votes": 3,
+      "support_20bar": 1243.2,
+      "resistance_20bar": 1845.07
+    },
+    {
+      "symbol": "SOLUSDT",
+      "market": "crypto",
+      "price": 57.91,
+      "rating": "sell",
+      "rating_score": -0.571,
+      "trend_strength": "strong",
+      "rsi_14": 32.296251,
+      "adx_14": 40.1,
+      "supertrend_direction": "down",
+      "ema_200": 86.365979,
+      "atr_pct_of_price": 7.99,
+      "bullish_votes": 0,
+      "bearish_votes": 4,
+      "support_20bar": 52.0,
+      "resistance_20bar": 78.48
+    },
+    {
+      "symbol": "^JKSE",
+      "market": "stock",
+      "price": 5194.490234,
+      "rating": "neutral",
+      "rating_score": 0.086,
+      "trend_strength": "weak",
+      "rsi_14": 41.629917,
+      "adx_14": 15.7,
+      "supertrend_direction": "up",
+      "ema_200": 6435.995391,
+      "atr_pct_of_price": 2.03,
+      "bullish_votes": 3,
+      "bearish_votes": 2,
+      "support_20bar": 5062.085938,
+      "resistance_20bar": 5493.834961
+    },
+    {
+      "symbol": "BBCA.JK",
+      "market": "idx",
+      "price": 5900.0,
+      "rating": "neutral",
+      "rating_score": 0.0,
+      "trend_strength": "moderate",
+      "rsi_14": 53.252388,
+      "adx_14": 31.4,
+      "supertrend_direction": "up",
+      "ema_200": 6365.190161,
+      "atr_pct_of_price": 3.04,
+      "bullish_votes": 2,
+      "bearish_votes": 2,
+      "support_20bar": 5425.0,
+      "resistance_20bar": 6200.0
+    },
+    {
+      "symbol": "BBRI.JK",
+      "market": "idx",
+      "price": 2900.0,
+      "rating": "neutral",
+      "rating_score": 0.086,
+      "trend_strength": "weak",
+      "rsi_14": 38.807052,
+      "adx_14": 15.0,
+      "supertrend_direction": "up",
+      "ema_200": 3220.063438,
+      "atr_pct_of_price": 2.81,
+      "bullish_votes": 3,
+      "bearish_votes": 2,
+      "support_20bar": 2900.0,
+      "resistance_20bar": 3200.0
+    },
+    {
+      "symbol": "TLKM.JK",
+      "market": "idx",
+      "price": 2090.0,
+      "rating": "neutral",
+      "rating_score": 0.0,
+      "trend_strength": "weak",
+      "rsi_14": 49.325846,
+      "adx_14": 11.8,
+      "supertrend_direction": "up",
+      "ema_200": 2607.559428,
+      "atr_pct_of_price": 3.44,
+      "bullish_votes": 2,
+      "bearish_votes": 2,
+      "support_20bar": 1990.0,
+      "resistance_20bar": 2250.0
+    },
+    {
+      "symbol": "AAPL",
+      "market": "stock",
+      "price": 338.649994,
+      "rating": "weak_buy",
+      "rating_score": 0.257,
+      "trend_strength": "weak",
+      "rsi_14": 40.606673,
+      "adx_14": 12.7,
+      "supertrend_direction": "up",
+      "ema_200": 314.734,
+      "atr_pct_of_price": 2.17,
+      "bullish_votes": 4,
+      "bearish_votes": 1,
+      "support_20bar": 338.149994,
+      "resistance_20bar": 360.829987
+    },
+    {
+      "symbol": "NVDA",
+      "market": "stock",
+      "price": 127.529999,
+      "rating": "sell",
+      "rating_score": -0.571,
+      "trend_strength": "strong",
+      "rsi_14": 32.597305,
+      "adx_14": 44.4,
+      "supertrend_direction": "down",
+      "ema_200": 193.808257,
+      "atr_pct_of_price": 7.91,
+      "bullish_votes": 0,
+      "bearish_votes": 4,
+      "support_20bar": 123.879997,
+      "resistance_20bar": 171.5
+    }
+  ],
+  "prediction": {
+    "top_by_volume": [
+      {
+        "id": "6053357",
+        "slug": "zuffa-fury-joshu-2026-12-11",
+        "question": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+        "outcomes": [
+          {
+            "outcome": "Fury",
+            "price": 0.0005,
+            "implied_probability_pct": 0.05,
+            "token_id": "40456586716316190956406758013737637360464016320015894674232444153730932206252"
+          },
+          {
+            "outcome": "Joshua",
+            "price": 0.9995,
+            "implied_probability_pct": 99.95,
+            "token_id": "42958873112596589793251043384325425559012062498511874545355582006276626511044"
+          }
+        ],
+        "volume_24h": 4222489.510477,
+        "volume_total": 4582474.597811,
+        "liquidity": 573550.79736,
+        "spread": 0.001,
+        "best_bid": null,
+        "best_ask": 0.001,
+        "active": true,
+        "closed": false,
+        "end_date": "2026-12-12T04:59:00Z",
+        "url": "https://polymarket.com/market/zuffa-fury-joshu-2026-12-11"
+      },
+      {
+        "id": "7746721",
+        "slug": "cs2-one6-furia-2026-12-12",
+        "question": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+        "outcomes": [
+          {
+            "outcome": "THE ONE",
+            "price": 0.185,
+            "implied_probability_pct": 18.5,
+            "token_id": "802604134488709086585229473461855771248220412426484753308556438238933286912"
+          },
+          {
+            "outcome": "FURIA",
+            "price": 0.815,
+            "implied_probability_pct": 81.5,
+            "token_id": "802604134488709086585229473461855771248220412426484753308556438238933286913"
+          }
+        ],
+        "volume_24h": 538853.31497,
+        "volume_total": 538853.31497,
+        "liquidity": 2649499.7588,
+        "spread": 0.01,
+        "best_bid": 0.18,
+        "best_ask": 0.19,
+        "active": true,
+        "closed": false,
+        "end_date": "2026-12-12T18:00:00Z",
+        "url": "https://polymarket.com/market/cs2-one6-furia-2026-12-12"
+      },
+      {
+        "id": "3215010",
+        "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+        "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+        "outcomes": [
+          {
+            "outcome": "Yes",
+            "price": 0.0095,
+            "implied_probability_pct": 0.95,
+            "token_id": "45053521911672808043600263178798111402897730682087979734684574823004307023433"
+          },
+          {
+            "outcome": "No",
+            "price": 0.9905,
+            "implied_probability_pct": 99.05,
+            "token_id": "54892629532396715672060844552184409083592827625930470370999146720346626910259"
+          }
+        ],
+        "volume_24h": 402988.45349,
+        "volume_total": 2295356.452005,
+        "liquidity": 151694.45919,
+        "spread": 0.001,
+        "best_bid": 0.009,
+        "best_ask": 0.01,
+        "active": true,
+        "closed": false,
+        "end_date": "2027-01-28T04:59:00Z",
+        "url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503"
+      },
+      {
+        "id": "561248",
+        "slug": "will-vivek-ramaswamy-win-the-2028-us-presidential-election",
+        "question": "Will Vivek Ramaswamy win the 2028 US Presidential Election?",
+        "outcomes": [
+          {
+            "outcome": "Yes",
+            "price": 0.0015,
+            "implied_probability_pct": 0.15,
+            "token_id": "48067717079255656974334181122173546721823870434119599450595298250019538972254"
+          },
+          {
+            "outcome": "No",
+            "price": 0.9985,
+            "implied_probability_pct": 99.85,
+            "token_id": "50325246165657443726245430907883748796540778371466135108478470877169556977248"
+          }
+        ],
+        "volume_24h": 402532.672,
+        "volume_total": 38598345.05259,
+        "liquidity": 1015532.63262,
+        "spread": 0.001,
+        "best_bid": 0.001,
+        "best_ask": 0.002,
+        "active": true,
+        "closed": false,
+        "end_date": "2028-11-08T04:59:00Z",
+        "url": "https://polymarket.com/market/will-vivek-ramaswamy-win-the-2028-us-presidential-election"
+      },
+      {
+        "id": "7647476",
+        "slug": "nhl-lak-sj-2026-12-11",
+        "question": "Kings vs. Sharks",
+        "outcomes": [
+          {
+            "outcome": "Kings",
+            "price": 0.535,
+            "implied_probability_pct": 53.5,
+            "token_id": "454665140500017765469521176136978645092433714381097421752432727839471566848"
+          },
+          {
+            "outcome": "Sharks",
+            "price": 0.465,
+            "implied_probability_pct": 46.5,
+            "token_id": "454665140500017765469521176136978645092433714381097421752432727839471566849"
+          }
+        ],
+        "volume_24h": 386270.385837,
+        "volume_total": 400779.640086,
+        "liquidity": 92436.5678,
+        "spread": 0.01,
+        "best_bid": 0.53,
+        "best_ask": 0.54,
+        "active": true,
+        "closed": false,
+        "end_date": "2026-12-12T03:00:00Z",
+        "url": "https://polymarket.com/market/nhl-lak-sj-2026-12-11"
+      },
+      {
+        "id": "561288",
+        "slug": "will-stephen-miller-win-the-2028-us-presidential-election",
+        "question": "Will Stephen Miller win the 2028 US Presidential Election?",
+        "outcomes": [
+          {
+            "outcome": "Yes",
+            "price": 0.0005,
+            "implied_probability_pct": 0.05,
+            "token_id": "33063604025784551809578185644557102651502995202346285309780936000784079844519"
+          },
+          {
+            "outcome": "No",
+            "price": 0.9995,
+            "implied_probability_pct": 99.95,
+            "token_id": "28804872559700273608877169941105023124862518776692331521195087691029679262809"
+          }
+        ],
+        "volume_24h": 377240.0,
+        "volume_total": 36680.0,
+        "liquidity": 576227.70098,
+        "spread": 0.001,
+        "best_bid": null,
+        "best_ask": 0.001,
+        "active": true,
+        "closed": false,
+        "end_date": "2028-11-07T00:00:00Z",
+        "url": "https://polymarket.com/market/will-stephen-miller-win-the-2028-us-presidential-election"
+      },
+      {
+        "id": "703257",
+        "slug": "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249",
+        "question": "Will the US confirm that aliens exist before 2027?",
+        "outcomes": [
+          {
+            "outcome": "Yes",
+            "price": 0.0065,
+            "implied_probability_pct": 0.65,
+            "token_id": "107505882767731489358349912513945399560393482969656700824895970500493757150417"
+          },
+          {
+            "outcome": "No",
+            "price": 0.9935,
+            "implied_probability_pct": 99.35,
+            "token_id": "7305630249804085635496399869905769372294302716159034447326228509068694952392"
+          }
+        ],
+        "volume_24h": 317391.63214,
+        "volume_total": 49631413.204977,
+        "liquidity": 1485544.29519,
+        "spread": 0.001,
+        "best_bid": 0.006,
+        "best_ask": 0.007,
+        "active": true,
+        "closed": false,
+        "end_date": "2027-01-01T04:59:00Z",
+        "url": "https://polymarket.com/market/will-the-us-confirm-that-aliens-exist-before-2027-789-924-249"
+      },
+      {
+        "id": "678416",
+        "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
+        "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+        "outcomes": [
+          {
+            "outcome": "Yes",
+            "price": 0.3815,
+            "implied_probability_pct": 38.15,
+            "token_id": "89576274136595202327975910079635847102293810595609428633134997662847357374694"
+          },
+          {
+            "outcome": "No",
+            "price": 0.6185,
+            "implied_probability_pct": 61.85,
+            "token_id": "95857328899006698426560952919509163544152315663112942013127648104914930931076"
+          }
+        ],
+        "volume_24h": 307081.664013,
+        "volume_total": 3916017.911746,
+        "liquidity": 118132.50895,
+        "spread": 0.007,
+        "best_bid": 0.378,
+        "best_ask": 0.385,
+        "active": true,
+        "closed": false,
+        "end_date": "2027-01-08T04:59:00Z",
+        "url": "https://polymarket.com/market/will-avengers-doomsday-be-the-top-grossing-movie-of-2026"
+      },
+      {
+        "id": "663583",
+        "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+        "question": "Will the Iranian regime fall before 2027?",
+        "outcomes": [
+          {
+            "outcome": "Yes",
+            "price": 0.0085,
+            "implied_probability_pct": 0.85,
+            "token_id": "10991849228756847439673778874175365458450913336396982752046655649803657501964"
+          },
+          {
+            "outcome": "No",
+            "price": 0.9915,
+            "implied_probability_pct": 99.15,
+            "token_id": "106181075047366745139197108801635573283215248045056329679360376976893016488727"
+          }
+        ],
+        "volume_24h": 297884.895429,
+        "volume_total": 32984953.594335,
+        "liquidity": 571688.68887,
+        "spread": 0.001,
+        "best_bid": 0.008,
+        "best_ask": 0.009,
+        "active": true,
+        "closed": false,
+        "end_date": "2027-01-01T04:59:00Z",
+        "url": "https://polymarket.com/market/will-the-iranian-regime-fall-by-the-end-of-2026"
+      },
+      {
+        "id": "6364436",
+        "slug": "government-shutdown-by-december-12",
+        "question": "Government shutdown by December 12?",
+        "outcomes": [
+          {
+            "outcome": "Yes",
+            "price": 0.0085,
+            "implied_probability_pct": 0.85,
+            "token_id": "106618226234420575464925687803810655149328378581404930412306724975458754634939"
+          },
+          {
+            "outcome": "No",
+            "price": 0.9915,
+            "implied_probability_pct": 99.15,
+            "token_id": "110234370526287683894729327696614873707144855943099848995226737849576275505124"
+          }
+        ],
+        "volume_24h": 267290.903002,
+        "volume_total": 968258.381996,
+        "liquidity": 64341.34846,
+        "spread": 0.005,
+        "best_bid": 0.006,
+        "best_ask": 0.011,
+        "active": true,
+        "closed": false,
+        "end_date": "2026-12-13T04:59:00Z",
+        "url": "https://polymarket.com/market/government-shutdown-by-december-12"
+      },
+      {
+        "id": "3215013",
+        "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+        "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+        "outcomes": [
+          {
+            "outcome": "Yes",
+            "price": 0.745,
+            "implied_probability_pct": 74.5,
+            "token_id": "58421987972100586826330616250690474504359298033602990223828098109695719571344"
+          },
+          {
+            "outcome": "No",
+            "price": 0.255,
+            "implied_probability_pct": 25.5,
+            "token_id": "63396423986062034636625373404202970920080078602349826866595954726582462497358"
+          }
+        ],
+        "volume_24h": 253684.547254,
+        "volume_total": 3372846.122432,
+        "liquidity": 519182.0762,
+        "spread": 0.01,
+        "best_bid": 0.74,
+        "best_ask": 0.75,
+        "active": true,
+        "closed": false,
+        "end_date": "2027-01-28T04:59:00Z",
+        "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
+      },
+      {
+        "id": "678414",
+        "slug": "will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026",
+        "question": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+        "outcomes": [
+          {
+            "outcome": "Yes",
+            "price": 0.62,
+            "implied_probability_pct": 62.0,
+            "token_id": "28161183422242370392388296744035422249088647252796713903067039294971789722479"
+          },
+          {
+            "outcome": "No",
+            "price": 0.38,
+            "implied_probability_pct": 38.0,
+            "token_id": "80757130658075377588211268321341672637109151783616954046136590997276659075008"
+          }
+        ],
+        "volume_24h": 252900.88898,
+        "volume_total": 2526949.450582,
+        "liquidity": 76239.3108,
+        "spread": 0.02,
+        "best_bid": 0.61,
+        "best_ask": 0.63,
+        "active": true,
+        "closed": false,
+        "end_date": "2027-01-08T04:59:00Z",
+        "url": "https://polymarket.com/market/will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026"
+      }
+    ],
+    "topics": {
+      "fed": [
+        {
+          "id": "3215010",
+          "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+          "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.0095,
+              "implied_probability_pct": 0.95,
+              "token_id": "45053521911672808043600263178798111402897730682087979734684574823004307023433"
+            },
+            {
+              "outcome": "No",
+              "price": 0.9905,
+              "implied_probability_pct": 99.05,
+              "token_id": "54892629532396715672060844552184409083592827625930470370999146720346626910259"
+            }
+          ],
+          "volume_24h": 402988.45349,
+          "volume_total": 2295356.452005,
+          "liquidity": 151562.72919,
+          "spread": 0.001,
+          "best_bid": 0.009,
+          "best_ask": 0.01,
+          "active": true,
+          "closed": false,
+          "end_date": "2027-01-28T04:59:00Z",
+          "url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503"
+        },
+        {
+          "id": "3215013",
+          "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+          "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.745,
+              "implied_probability_pct": 74.5,
+              "token_id": "58421987972100586826330616250690474504359298033602990223828098109695719571344"
+            },
+            {
+              "outcome": "No",
+              "price": 0.255,
+              "implied_probability_pct": 25.5,
+              "token_id": "63396423986062034636625373404202970920080078602349826866595954726582462497358"
+            }
+          ],
+          "volume_24h": 253684.547254,
+          "volume_total": 3372846.122432,
+          "liquidity": 531232.5721,
+          "spread": 0.01,
+          "best_bid": 0.74,
+          "best_ask": 0.75,
+          "active": true,
+          "closed": false,
+          "end_date": "2027-01-28T04:59:00Z",
+          "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
+        },
+        {
+          "id": "3215012",
+          "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+          "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.235,
+              "implied_probability_pct": 23.5,
+              "token_id": "63563009510989471204377539732457086916124654411092982704760023438039220215330"
+            },
+            {
+              "outcome": "No",
+              "price": 0.765,
+              "implied_probability_pct": 76.5,
+              "token_id": "36342864926284644003283595741257595655709757799681943153551982143131732331338"
+            }
+          ],
+          "volume_24h": 188430.583753,
+          "volume_total": 2886944.467823,
+          "liquidity": 638251.2894,
+          "spread": 0.01,
+          "best_bid": 0.23,
+          "best_ask": 0.24,
+          "active": true,
+          "closed": false,
+          "end_date": "2027-01-28T04:59:00Z",
+          "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
+        },
+        {
+          "id": "3215011",
+          "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+          "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.008,
+              "implied_probability_pct": 0.8,
+              "token_id": "55531205670373260499988385930313327116586167390725681551489621136380793885916"
+            },
+            {
+              "outcome": "No",
+              "price": 0.992,
+              "implied_probability_pct": 99.2,
+              "token_id": "109592678904810057002493483716660995296395997473352977641574408716547799045975"
+            }
+          ],
+          "volume_24h": 155986.893074,
+          "volume_total": 2213176.02643,
+          "liquidity": 380549.48293,
+          "spread": 0.002,
+          "best_bid": 0.007,
+          "best_ask": 0.009,
+          "active": true,
+          "closed": false,
+          "end_date": "2027-01-28T04:59:00Z",
+          "url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504"
+        },
+        {
+          "id": "3215014",
+          "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
+          "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.015,
+              "implied_probability_pct": 1.5,
+              "token_id": "42452047366442275682382090045397807109079755041679563479952649068752467853296"
+            },
+            {
+              "outcome": "No",
+              "price": 0.985,
+              "implied_probability_pct": 98.5,
+              "token_id": "98510419442387454895805766707264980500719881328500989992133076060209252362108"
+            }
+          ],
+          "volume_24h": 139213.418873,
+          "volume_total": 1731458.918333,
+          "liquidity": 210861.92903,
+          "spread": 0.002,
+          "best_bid": 0.014,
+          "best_ask": 0.016,
+          "active": true,
+          "closed": false,
+          "end_date": "2027-01-28T04:59:00Z",
+          "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507"
+        }
+      ],
+      "bitcoin": [
+        {
+          "id": "1144471",
+          "slug": "will-satoshi-move-any-bitcoin-in-2026",
+          "question": "Will Satoshi move any Bitcoin in 2026?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.0135,
+              "implied_probability_pct": 1.35,
+              "token_id": "112007327373263623178671509828927834172092799802464528122988153704237637965568"
+            },
+            {
+              "outcome": "No",
+              "price": 0.9865,
+              "implied_probability_pct": 98.65,
+              "token_id": "69471008782374192790909758203453762302247599306255707151301915677252063291760"
+            }
+          ],
+          "volume_24h": 215181.567251,
+          "volume_total": 21790670.326472,
+          "liquidity": 327362.74458,
+          "spread": 0.001,
+          "best_bid": 0.013,
+          "best_ask": 0.014,
+          "active": true,
+          "closed": false,
+          "end_date": "2027-01-01T04:59:00Z",
+          "url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-in-2026"
+        },
+        {
+          "id": "1345531",
+          "slug": "will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343",
+          "question": "Will Bitcoin reach $90,000 by December 31, 2026?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.0055,
+              "implied_probability_pct": 0.55,
+              "token_id": "89384721767526056909881321094852287855436067743554155484781205764118128944311"
+            },
+            {
+              "outcome": "No",
+              "price": 0.9945,
+              "implied_probability_pct": 99.45,
+              "token_id": "89935193776001764234914810530894985625350942201527563326613427606200761992090"
+            }
+          ],
+          "volume_24h": 127834.684299,
+          "volume_total": 5260098.835267,
+          "liquidity": 252165.31992,
+          "spread": 0.001,
+          "best_bid": 0.005,
+          "best_ask": 0.006,
+          "active": true,
+          "closed": false,
+          "end_date": "2027-01-01T05:00:00Z",
+          "url": "https://polymarket.com/market/will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343"
+        },
+        {
+          "id": "1339768",
+          "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+          "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.3025,
+              "implied_probability_pct": 30.25,
+              "token_id": "4255890554350661695724949176183233033027635903850796430457642328613772591960"
+            },
+            {
+              "outcome": "No",
+              "price": 0.6975,
+              "implied_probability_pct": 69.75,
+              "token_id": "69924622127743346860742491804606293768199148137604178160078893238641086573607"
+            }
+          ],
+          "volume_24h": 122037.746055,
+          "volume_total": 6968369.791076,
+          "liquidity": 108753.02449,
+          "spread": 0.003,
+          "best_bid": 0.301,
+          "best_ask": 0.304,
+          "active": true,
+          "closed": false,
+          "end_date": "2027-01-01T05:00:00Z",
+          "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959"
+        },
+        {
+          "id": "7650765",
+          "slug": "will-bitcoin-reach-52k-december-7-13-2026",
+          "question": "Will Bitcoin reach $52,000 December 7-13?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.018,
+              "implied_probability_pct": 1.8,
+              "token_id": "686194104154065948284183316278202029263387373933417428690068600233813606400"
+            },
+            {
+              "outcome": "No",
+              "price": 0.982,
+              "implied_probability_pct": 98.2,
+              "token_id": "686194104154065948284183316278202029263387373933417428690068600233813606401"
+            }
+          ],
+          "volume_24h": 121894.564701,
+          "volume_total": 243104.666995,
+          "liquidity": 85402.07191,
+          "spread": 0.002,
+          "best_bid": 0.017,
+          "best_ask": 0.019,
+          "active": true,
+          "closed": false,
+          "end_date": "2026-12-14T05:00:00Z",
+          "url": "https://polymarket.com/market/will-bitcoin-reach-52k-december-7-13-2026"
+        },
+        {
+          "id": "7738724",
+          "slug": "will-bitcoin-dip-to-44k-on-december-11-2026",
+          "question": "Will Bitcoin dip to $44,000 on December 11?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.0005,
+              "implied_probability_pct": 0.05,
+              "token_id": "632666016439345902345814591901783905814200793844052416672484831838431346688"
+            },
+            {
+              "outcome": "No",
+              "price": 0.9995,
+              "implied_probability_pct": 99.95,
+              "token_id": "632666016439345902345814591901783905814200793844052416672484831838431346689"
+            }
+          ],
+          "volume_24h": 115125.622114,
+          "volume_total": 115125.622114,
+          "liquidity": 34939.07272,
+          "spread": 0.001,
+          "best_bid": null,
+          "best_ask": 0.001,
+          "active": true,
+          "closed": false,
+          "end_date": "2026-12-12T05:00:00Z",
+          "url": "https://polymarket.com/market/will-bitcoin-dip-to-44k-on-december-11-2026"
+        }
+      ],
+      "election": [
+        {
+          "id": "561248",
+          "slug": "will-vivek-ramaswamy-win-the-2028-us-presidential-election",
+          "question": "Will Vivek Ramaswamy win the 2028 US Presidential Election?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.0015,
+              "implied_probability_pct": 0.15,
+              "token_id": "48067717079255656974334181122173546721823870434119599450595298250019538972254"
+            },
+            {
+              "outcome": "No",
+              "price": 0.9985,
+              "implied_probability_pct": 99.85,
+              "token_id": "50325246165657443726245430907883748796540778371466135108478470877169556977248"
+            }
+          ],
+          "volume_24h": 402532.672,
+          "volume_total": 38598345.05259,
+          "liquidity": 1015569.62262,
+          "spread": 0.001,
+          "best_bid": 0.001,
+          "best_ask": 0.002,
+          "active": true,
+          "closed": false,
+          "end_date": "2028-11-08T04:59:00Z",
+          "url": "https://polymarket.com/market/will-vivek-ramaswamy-win-the-2028-us-presidential-election"
+        },
+        {
+          "id": "561288",
+          "slug": "will-stephen-miller-win-the-2028-us-presidential-election",
+          "question": "Will Stephen Miller win the 2028 US Presidential Election?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.0005,
+              "implied_probability_pct": 0.05,
+              "token_id": "33063604025784551809578185644557102651502995202346285309780936000784079844519"
+            },
+            {
+              "outcome": "No",
+              "price": 0.9995,
+              "implied_probability_pct": 99.95,
+              "token_id": "28804872559700273608877169941105023124862518776692331521195087691029679262809"
+            }
+          ],
+          "volume_24h": 377240.0,
+          "volume_total": 36680.0,
+          "liquidity": 576264.73598,
+          "spread": 0.001,
+          "best_bid": null,
+          "best_ask": 0.001,
+          "active": true,
+          "closed": false,
+          "end_date": "2028-11-07T00:00:00Z",
+          "url": "https://polymarket.com/market/will-stephen-miller-win-the-2028-us-presidential-election"
+        },
+        {
+          "id": "679018",
+          "slug": "will-marine-le-pen-win-the-2027-french-presidential-election",
+          "question": "Will Marine Le Pen win the 2027 French presidential election?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.4245,
+              "implied_probability_pct": 42.45,
+              "token_id": "55764212211467781322980371912612507865974994976253196346176314491480419639168"
+            },
+            {
+              "outcome": "No",
+              "price": 0.5755,
+              "implied_probability_pct": 57.55,
+              "token_id": "5649717099758674861276159343380402289083378331461490840325685141994171250523"
+            }
+          ],
+          "volume_24h": 166120.297527,
+          "volume_total": 7788972.492361,
+          "liquidity": 872452.11302,
+          "spread": 0.001,
+          "best_bid": 0.424,
+          "best_ask": 0.425,
+          "active": true,
+          "closed": false,
+          "end_date": "2027-04-19T03:59:00Z",
+          "url": "https://polymarket.com/market/will-marine-le-pen-win-the-2027-french-presidential-election"
+        },
+        {
+          "id": "679022",
+          "slug": "will-david-lisnard-win-the-2027-french-presidential-election",
+          "question": "Will David Lisnard win the 2027 French presidential election?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.3165,
+              "implied_probability_pct": 31.65,
+              "token_id": "55404192439775628931124671719520886657525387168536821457706619003199189099864"
+            },
+            {
+              "outcome": "No",
+              "price": 0.6835,
+              "implied_probability_pct": 68.35,
+              "token_id": "79358475953126059185096320578578995575874288599466094920037110232928386404141"
+            }
+          ],
+          "volume_24h": 150153.938744,
+          "volume_total": 11878144.471689,
+          "liquidity": 693006.54244,
+          "spread": 0.001,
+          "best_bid": 0.316,
+          "best_ask": 0.317,
+          "active": true,
+          "closed": false,
+          "end_date": "2027-04-19T03:59:00Z",
+          "url": "https://polymarket.com/market/will-david-lisnard-win-the-2027-french-presidential-election"
+        },
+        {
+          "id": "679054",
+          "slug": "will-sbastien-lecornu-win-the-2027-french-presidential-election",
+          "question": "Will Sébastien Lecornu win the 2027 French presidential election?",
+          "outcomes": [
+            {
+              "outcome": "Yes",
+              "price": 0.0015,
+              "implied_probability_pct": 0.15,
+              "token_id": "56479574037559870494474863426788778064776404338812899351171813846265674472432"
+            },
+            {
+              "outcome": "No",
+              "price": 0.9985,
+              "implied_probability_pct": 99.85,
+              "token_id": "114078523914850876343870259417709153700633564598545342438356128845010831415698"
+            }
+          ],
+          "volume_24h": 120406.875,
+          "volume_total": 3528032.628656,
+          "liquidity": 408954.71668,
+          "spread": 0.001,
+          "best_bid": 0.001,
+          "best_ask": 0.002,
+          "active": true,
+          "closed": false,
+          "end_date": "2027-04-19T03:59:00Z",
+          "url": "https://polymarket.com/market/will-sbastien-lecornu-win-the-2027-french-presidential-election"
+        }
+      ]
+    }
+  },
+  "backtests": {
+    "comparisons": [
+      {
+        "symbol": "BTCUSDT",
+        "market": "crypto",
+        "bars": 700,
+        "ranking": [
+          {
+            "strategy": "rsi_pullback",
+            "total_return_pct": 11.21,
+            "sharpe": 0.61,
+            "max_drawdown_pct": 10.25,
+            "win_rate_pct": 50.0,
+            "trades": 4
+          },
+          {
+            "strategy": "triple_ema",
+            "total_return_pct": 8.61,
+            "sharpe": 0.32,
+            "max_drawdown_pct": 18.08,
+            "win_rate_pct": 33.3,
+            "trades": 9
+          },
+          {
+            "strategy": "ema_cross",
+            "total_return_pct": -8.16,
+            "sharpe": -0.1,
+            "max_drawdown_pct": 32.79,
+            "win_rate_pct": 33.3,
+            "trades": 6
+          },
+          {
+            "strategy": "keltner_breakout",
+            "total_return_pct": -6.19,
+            "sharpe": -0.15,
+            "max_drawdown_pct": 25.57,
+            "win_rate_pct": 28.6,
+            "trades": 7
+          },
+          {
+            "strategy": "supertrend",
+            "total_return_pct": -15.31,
+            "sharpe": -0.23,
+            "max_drawdown_pct": 31.68,
+            "win_rate_pct": 50.0,
+            "trades": 8
+          },
+          {
+            "strategy": "donchian_breakout",
+            "total_return_pct": -13.56,
+            "sharpe": -0.25,
+            "max_drawdown_pct": 38.34,
+            "win_rate_pct": 40.0,
+            "trades": 10
+          },
+          {
+            "strategy": "macd_cross",
+            "total_return_pct": -34.37,
+            "sharpe": -0.59,
+            "max_drawdown_pct": 34.81,
+            "win_rate_pct": 25.9,
+            "trades": 27
+          },
+          {
+            "strategy": "rsi_reversion",
+            "total_return_pct": -39.76,
+            "sharpe": -0.64,
+            "max_drawdown_pct": 51.14,
+            "win_rate_pct": 20.0,
+            "trades": 5
+          },
+          {
+            "strategy": "bb_reversion",
+            "total_return_pct": -38.74,
+            "sharpe": -0.66,
+            "max_drawdown_pct": 58.05,
+            "win_rate_pct": 71.4,
+            "trades": 14
+          }
+        ],
+        "buy_and_hold_return_pct": -49.79
+      },
+      {
+        "symbol": "ETHUSDT",
+        "market": "crypto",
+        "bars": 700,
+        "ranking": [
+          {
+            "strategy": "ema_cross",
+            "total_return_pct": 53.21,
+            "sharpe": 0.76,
+            "max_drawdown_pct": 35.74,
+            "win_rate_pct": 50.0,
+            "trades": 4
+          },
+          {
+            "strategy": "triple_ema",
+            "total_return_pct": 45.38,
+            "sharpe": 0.72,
+            "max_drawdown_pct": 41.77,
+            "win_rate_pct": 42.9,
+            "trades": 7
+          },
+          {
+            "strategy": "supertrend",
+            "total_return_pct": 38.45,
+            "sharpe": 0.62,
+            "max_drawdown_pct": 47.67,
+            "win_rate_pct": 50.0,
+            "trades": 6
+          },
+          {
+            "strategy": "keltner_breakout",
+            "total_return_pct": 1.55,
+            "sharpe": 0.15,
+            "max_drawdown_pct": 33.18,
+            "win_rate_pct": 57.1,
+            "trades": 7
+          },
+          {
+            "strategy": "macd_cross",
+            "total_return_pct": -32.52,
+            "sharpe": -0.21,
+            "max_drawdown_pct": 59.02,
+            "win_rate_pct": 26.1,
+            "trades": 23
+          },
+          {
+            "strategy": "donchian_breakout",
+            "total_return_pct": -39.91,
+            "sharpe": -0.59,
+            "max_drawdown_pct": 57.21,
+            "win_rate_pct": 33.3,
+            "trades": 12
+          },
+          {
+            "strategy": "rsi_reversion",
+            "total_return_pct": -52.32,
+            "sharpe": -0.67,
+            "max_drawdown_pct": 61.33,
+            "win_rate_pct": 20.0,
+            "trades": 5
+          },
+          {
+            "strategy": "rsi_pullback",
+            "total_return_pct": -28.57,
+            "sharpe": -0.78,
+            "max_drawdown_pct": 36.4,
+            "win_rate_pct": 0.0,
+            "trades": 2
+          },
+          {
+            "strategy": "bb_reversion",
+            "total_return_pct": -64.99,
+            "sharpe": -1.0,
+            "max_drawdown_pct": 72.76,
+            "win_rate_pct": 36.4,
+            "trades": 11
+          }
+        ],
+        "buy_and_hold_return_pct": -55.41
+      }
+    ],
+    "walk_forward": [
+      {
+        "symbol": "BTCUSDT",
+        "strategy": "rsi_pullback",
+        "verdict": {
+          "label": "overfitted",
+          "reason": "out-of-sample performance is non-positive; in-sample results did not carry forward"
+        },
+        "summary": {
+          "mean_in_sample_sharpe": 1.777,
+          "mean_out_of_sample_sharpe": -0.49,
+          "degradation_pct": 127.6,
+          "mean_out_of_sample_return_pct": -0.91,
+          "profitable_folds": "0/3",
+          "folds_beating_buy_and_hold": "3/3",
+          "params_stable": false
+        }
+      }
+    ]
+  },
+  "errors": []
+}
